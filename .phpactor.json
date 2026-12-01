@@ -1,0 +1,9 @@
+{
+    "$schema": "/home/danyk/.local/share/nvim/lazy/phpactor/phpactor.schema.json",
+    "symfony.enabled": true,
+    "indexer.exclude_patterns": [
+        "/vendor/**/Tests/**/*",
+        "/vendor/**/tests/**/*",
+        "/var/cache/**/*"
+    ]
+}
