@@ -1,13 +1,21 @@
-<h1>Hello world! Number = {{ number }}</h1>
+{% extends 'base.html.twig' %}
 
-{% if number > 50 %}
-    <p>Number more than 50</p>
-{% else %}
-    <p>Number equal or less than 50</p>
-{% endif %}
+{% block title %}
+    Lucky Number
+{% endblock %}
 
-<ul>
-{% for item in list %}
-    <li>{{ item }}</li>
-{% endfor %}
-</ul>
+{% block body %}
+    <h1>Hello world! Number = {{ number }}</h1>
+
+    {% if number > 50 %}
+        <p>Number more than 50</p>
+    {% else %}
+        <p>Number equal or less than 50</p>
+    {% endif %}
+
+    <ul>
+    {% for item in list %}
+        <li>{{ item }}</li>
+    {% endfor %}
+    </ul>
+{% endblock %}

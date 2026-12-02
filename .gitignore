@@ -22,3 +22,10 @@
 /.env
 /.env.dev
 /.env.test
+/.php-cs-fixer.cache
+/.phpactor.json
+/.twig-cs-fixer.cache
+
+###> phpstan/phpstan ###
+phpstan.dist.neon
+###< phpstan/phpstan ###

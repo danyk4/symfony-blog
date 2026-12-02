@@ -19,4 +19,12 @@ class LuckyController extends AbstractController
             'list' => $list,
         ]);
     }
+
+    #[Route('/lucky/test1')]
+    public function test1(): Response
+    {
+        return $this->render('lucky/test1.html.twig', [
+
+        ]);
+    }
 }
