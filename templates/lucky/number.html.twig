@@ -18,4 +18,6 @@
         <li>{{ item }}</li>
     {% endfor %}
     </ul>
+
+    {{ render(controller('App\\Controller\\LuckyController::test1')) }}
 {% endblock %}

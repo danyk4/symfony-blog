@@ -4,8 +4,21 @@
         <meta charset="UTF-8">
         <title>{% block title %}Blog{% endblock %}</title>
         <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 128 128%22><text y=%221.2em%22 font-size=%2296%22>⚫️</text><text y=%221.3em%22 x=%220.2em%22 font-size=%2276%22 fill=%22%23fff%22>sf</text></svg>">
+
+        <!-- Fonts -->
+        <link href="https://fonts.googleapis.com" rel="preconnect">
+        <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inconsolata:wght@200;300;400;500;600;700;800;900&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
         {% block stylesheets %}
         {% endblock %}
+
+        <!-- Vendor CSS Files -->
+        <link href="{{ asset('bootstrap/bootstrap.min.css') }}" rel="stylesheet">
+        <link href="{{ asset('bootstrap/bootstrap-icons.min.css') }}" rel="stylesheet">
+
+        <!-- Main CSS File -->
+        <!-- <link href="assets/css/main.css" rel="stylesheet"> -->
 
         {% block javascripts %}
             {% block importmap %}{{ importmap('app') }}{% endblock %}
@@ -13,6 +26,164 @@
 
     </head>
     <body>
+        <header id="header" class="header sticky-top">
+        <div class="container-fluid container-xl position-relative">
+
+        <div class="top-row">
+            <div class="dateline d-none d-xl-block">
+            Monday, November 23, 2026<br>
+            <span>Port Alder · Vol. 11, No. 224</span>
+            </div>
+
+            <a href="index.html" class="logo">
+            <!-- Uncomment the line below if you also wish to use an image logo -->
+            <!-- <img src="assets/img/logo.webp" alt=""> -->
+            <h1 class="sitename">Dispatch</h1>
+            </a>
+
+            <div class="masthead-actions d-none d-xl-flex">
+            <a href="search-results.html" class="search-link" aria-label="Search Dispatch"><i class="bi bi-search"></i></a>
+            <a href="about.html#funding" class="btn-member">Become a member</a>
+            </div>
+        </div>
+
+        </div>
+
+        <div class="nav-wrap">
+        <div class="container d-flex justify-content-center position-relative">
+            <nav id="navmenu" class="navmenu">
+            <ul>
+                <li><a href="index.html" class="active">Front page</a></li>
+                <li><a href="category.html">City Hall</a></li>
+                <li><a href="index.html#wards">Wards</a></li>
+                <li><a href="index.html#vote-tracker">Council votes</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="corrections.html">Corrections</a></li>
+                <li class="dropdown"><a href="index.html#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                    <li><a href="index.html#">Dropdown 1</a></li>
+                    <li class="dropdown"><a href="index.html#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                    <ul>
+                        <li><a href="index.html#">Deep Dropdown 1</a></li>
+                        <li><a href="index.html#">Deep Dropdown 2</a></li>
+                        <li><a href="index.html#">Deep Dropdown 3</a></li>
+                        <li><a href="index.html#">Deep Dropdown 4</a></li>
+                        <li><a href="index.html#">Deep Dropdown 5</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="index.html#">Dropdown 2</a></li>
+                    <li><a href="index.html#">Dropdown 3</a></li>
+                    <li><a href="index.html#">Dropdown 4</a></li>
+                </ul>
+                </li>
+                <li><a href="contact.html">Send a tip</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+        </div>
+        </div>
+
+    </header>
+
+    <main class="main">
         {% block body %}{% endblock %}
+    </main>
+
+    <footer id="footer" class="footer">
+        <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3 mb-3 mb-md-0">
+            <div class="widget">
+                <h3 class="widget-heading">About Dispatch</h3>
+                <p class="mb-3">A nonprofit newsroom covering the six wards of Port Alder since 2016, paid for by the people who read it.</p>
+                <p class="mb-1">41 Cannery Street, Port Alder</p>
+                <p class="mb-1">(360) 555-0142 · <a href="https://bootstrapmade.com/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="35415c454675504d54584559501b565a58">[email&#160;protected]</a></p>
+                <p class="mb-4">Newsroom open Mon–Fri, 8 a.m.–6 p.m.</p>
+                <p class="mb-0">
+                <a href="about.html#funding" class="btn-learn-more">Become a member</a>
+                </p>
+            </div>
+            </div>
+            <div class="col-md-6 col-lg-3 ps-lg-5 mb-3 mb-md-0">
+            <div class="widget">
+                <h3 class="widget-heading">The paper</h3>
+                <ul class="list-unstyled float-start me-5">
+                <li><a href="index.html">Front page</a></li>
+                <li><a href="category.html">City Hall</a></li>
+                <li><a href="search-results.html">Search</a></li>
+                </ul>
+                <ul class="list-unstyled float-start">
+                <li><a href="about.html">About us</a></li>
+                <li><a href="corrections.html">Corrections</a></li>
+                <li><a href="contact.html">Send a tip</a></li>
+                </ul>
+            </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+            <div class="widget">
+                <h3 class="widget-heading">Just filed</h3>
+                <ul class="list-unstyled footer-blog-entry">
+                <li>
+                    <span class="d-block date">Nov. 23, 2026 · 5:52 a.m.</span>
+                    <a href="blog-details.html">Cannery Street closes nine weeks for a century-old water main</a>
+                </li>
+                <li>
+                    <span class="d-block date">Nov. 23, 2026 · 5:20 a.m.</span>
+                    <a href="blog-details.html">School board sets a March vote on an $18 million levy</a>
+                </li>
+                </ul>
+            </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+            <div class="widget">
+                <h3 class="widget-heading">Follow the newsroom</h3>
+                <ul class="list-unstyled social-icons light mb-3">
+                <li><a href="index.html#" aria-label="Facebook"><span class="bi bi-facebook"></span></a></li>
+                <li><a href="index.html#" aria-label="X"><span class="bi bi-twitter-x"></span></a></li>
+                <li><a href="index.html#" aria-label="Instagram"><span class="bi bi-instagram"></span></a></li>
+                <li><a href="index.html#" aria-label="RSS"><span class="bi bi-rss"></span></a></li>
+                </ul>
+            </div>
+
+            <div class="widget">
+                <div class="footer-subscribe">
+                    <h3 class="widget-heading">The Morning Budget, 6:30 a.m.</h3>
+                    <form action="https://bootstrapmade.com/content/demo/Dispatch/forms/newsletter.php" method="post" class="php-email-form">
+                        <div class="mb-2">
+                        <input type="email" class="form-control" name="email" placeholder="Your email" aria-label="Your email" required="">
+                        <button type="submit" class="btn btn-link" aria-label="Subscribe">
+                            <span class="bi bi-arrow-right"></span>
+                        </button>
+                        </div>
+                        <div class="loading">Loading</div>
+                        <div class="error-message"></div>
+                        <div class="sent-message">You are on the list. The next budget arrives at 6:30 a.m.</div>
+                    </form>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="copyright d-flex flex-column flex-md-row align-items-center justify-content-md-between">
+            <p>© <span>Copyright</span> <strong class="px-1 sitename">Dispatch</strong> <span>All Rights Reserved</span></p>
+            <div class="credits">
+            <!-- All the links in the footer should remain intact. -->
+            <!-- You can delete the links only if you've purchased the pro version. -->
+            <!-- Licensing information: https://bootstrapmade.com/license/ -->
+            <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+            Designed by <a href="#">Some</a>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="index.html#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Vendor JS Files -->
+    <script src="{{ asset('bootstrap/bootstrap.bundle.min.js') }}"></script>
+
+    <!-- Main JS File -->
+    <script src="{{ asset('app.js') }}"></script>
     </body>
 </html>
